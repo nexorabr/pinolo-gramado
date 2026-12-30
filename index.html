@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Pinolo Caffè | Cafeteria em Gramado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--mad:#26150d;--mad2:#3b2214;--verm:#a5202f;--verd:#1f4a3a;--cre:#f6ecdc;--ouro:#e6b566}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Albert Sans',sans-serif;background:var(--cre);color:var(--mad);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1.08}
+.w{padding:72px 22px;max-width:1160px;margin:0 auto}
+.dk{background:var(--mad);color:var(--cre)}.vd{background:var(--verd);color:var(--cre)}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--verm);margin-bottom:14px}
+.dk .eyebrow,.vd .eyebrow{color:var(--ouro)}
+h2{font-size:clamp(32px,8vw,52px);margin-bottom:18px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--verm);color:#fff;text-decoration:none;font-weight:700;border-radius:4px}
+.bt.o{background:var(--ouro);color:var(--mad)}
+nav{position:sticky;top:0;z-index:5;background:var(--mad);color:var(--cre);display:flex;justify-content:space-between;align-items:center;padding:10px 22px}
+nav b{font-family:'Rozha One';font-weight:400;font-size:20px}nav .bt{min-height:40px;padding:0 16px;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--mad)}
+.hero .pic{aspect-ratio:4/4.4;overflow:hidden}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px 22px 56px;color:var(--cre)}
+.hero h1{font-size:clamp(44px,12vw,84px);margin-bottom:16px}.hero h1 em{color:var(--ouro);font-style:normal}
+.hero p{max-width:30em;margin-bottom:26px;opacity:.92}.hero .bts{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--verm);color:#fff;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 40px;padding:22px;text-align:center;font-weight:600}
+.faixa b{font-family:'Rozha One';font-weight:400;font-size:30px;margin-right:8px}
+.grid{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 8px 30px rgba(38,21,13,.12)}
+.card .pic{aspect-ratio:4/4.6}.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:24px 22px 28px;min-width:0}.ct .n{color:var(--verm);font-weight:700;letter-spacing:.14em}
+.ct h3{font-size:32px;margin:6px 0 10px}.ct p{margin-bottom:20px}
+.frase{font-family:'Rozha One';font-size:clamp(28px,7.5vw,54px);line-height:1.2;max-width:20em}
+.oc{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);margin-top:30px}
+.oc div{border:1px solid rgba(246,236,220,.35);padding:26px 22px;border-radius:6px}.oc h3{font-size:26px;margin-bottom:8px;color:var(--ouro)}
+.casa{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
+.casa .pic{aspect-ratio:4/5;border-radius:6px;overflow:hidden}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.gal img.l{grid-column:1/-1;aspect-ratio:4/3}
+figure{padding:30px 24px;border-left:4px solid var(--ouro);background:rgba(246,236,220,.07);margin-top:20px}
+blockquote{font-size:20px;line-height:1.5;margin-bottom:12px}figcaption{font-weight:700;color:var(--ouro)}figcaption span{font-weight:400;opacity:.75}
+[data-pedido]{background:#fff;padding:28px 22px;border-radius:6px;margin-top:24px;color:var(--mad)}
+fieldset{border:0;padding:0;margin-bottom:18px;display:grid;gap:10px}legend{font-family:'Rozha One';font-size:24px;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){display:flex;align-items:center;padding:12px 16px;border:2px solid #d9c9b0;border-radius:4px;background:var(--cre)}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--verd);border-color:var(--verd);color:#fff}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--verm);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid #d9c9b0;border-radius:4px;padding:0 14px;margin:8px 0 16px;font-family:inherit;background:#fff}
+[data-msg]{background:var(--cre);padding:14px;border-radius:4px;margin-bottom:18px;font-size:15px}
+details{border-bottom:1px solid #d9c9b0}summary{font-weight:700;font-size:18px;padding:10px 0}details p{padding:0 0 18px;max-width:40em}
+.hor{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}.hor li{list-style:none;display:flex;justify-content:space-between;border-bottom:1px solid rgba(246,236,220,.25);padding:10px 0}
+.hor ul{padding:0}
+footer{background:#150b06;color:var(--cre);text-align:center;padding:30px 22px 110px;font-size:14px}
+.fx{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;}
+.fx.v{transform:none}.fx .bt{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+@media(min-width:900px){
+.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:600px}.hero .pic{aspect-ratio:auto;order:2}.hero .tx{align-self:center;padding:60px 56px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .card:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.oc{grid-template-columns:repeat(3,minmax(0,1fr))}.casa{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal img.l{grid-column:auto;aspect-ratio:3/4}
+.hor{grid-template-columns:repeat(2,minmax(0,1fr))}.fx{display:none}
+.depg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+}
+</style></head><body>
+<nav><b>Pinolo Caffè</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5554981267132?text=Oi%2C%20Pinolo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+<header class="hero"><div class="pic"><img src="img/bruschetta.jpg" alt="Bruschetta com bacon no prato verde" data-abre="0"></div>
+<div class="tx"><div class="eyebrow" data-abre="1" style="color:var(--ouro)">Cafeteria em Gramado</div><h1 data-abre="2">Café, bolo e <em>bruschetta</em> na Borges de Medeiros</h1>
+<p data-abre="3">Cafés, tortas, salgados e itens de café da manhã, numa casa de madeira no Centro de Gramado. Peça pelo WhatsApp.</p>
+<div class="bts" data-abre="4" data-cta-topo><a data-btn class="bt o" href="https://wa.me/5554981267132?text=Oi%2C%20Pinolo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt" href="#vitrine">Ver a vitrine</a></div></div></header>
+<div class="faixa"><span><b>4,9</b>nota no Google</span><span><b>175</b>avaliações</span><span>Aberto todos os dias, 8h às 19h</span></div>
+<section id="vitrine" class="w"><div class="eyebrow">A vitrine</div><h2>O que vai bem com a sua pausa</h2><p style="margin-bottom:34px;max-width:36em">Escolha, toque no botão e a mensagem já sai pronta para o WhatsApp da casa. Valores a gente passa na conversa.</p>
+<div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/bruschetta.jpg" alt="Bruschetta" loading="lazy"></div><div class="ct"><span class="n">01</span><h3>Bruschetta</h3><p>Pão tostado com bacon crocante e folhas. Para o café da manhã ou o brunch.</p><a data-btn class="bt" href="https://wa.me/5554981267132?text=Oi%2C%20Pinolo%21%20Vim%20pelo%20site%20e%20quero%20a%20bruschetta.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo de chocolate" loading="lazy"></div><div class="ct"><span class="n">02</span><h3>Bolo de chocolate</h3><p>Fatia generosa de bolo de chocolate com café, para dividir ou para comer sozinho. Vai bem com qualquer bebida quente.</p><a data-btn class="bt" href="https://wa.me/5554981267132?text=Oi%2C%20Pinolo%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cappuccino.jpg" alt="Cappuccino" loading="lazy"></div><div class="ct"><span class="n">03</span><h3>Cappuccino</h3><p>Com espuma cremosa. Para a pausa da tarde em Gramado.</p><a data-btn class="bt" href="https://wa.me/5554981267132?text=Oi%2C%20Pinolo%21%20Vim%20pelo%20site%20e%20quero%20um%20cappuccino.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/sanduiche.jpg" alt="Sanduíche" loading="lazy"></div><div class="ct"><span class="n">04</span><h3>Sanduíche</h3><p>No pão fresco, com café ao lado. Para o almoço leve ou o lanche antes de seguir o passeio.</p><a data-btn class="bt" href="https://wa.me/5554981267132?text=Oi%2C%20Pinolo%21%20Vim%20pelo%20site%20e%20quero%20o%20sandu%C3%ADche.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Mesa de brunch" loading="lazy"></div><div class="ct"><span class="n">05</span><h3>Mesa de brunch</h3><p>Sanduíche, bruschetta e café na mesma mesa, na calçada da Borges de Medeiros. Para ir em dupla ou em grupo.</p><a data-btn class="bt" href="https://wa.me/5554981267132?text=Oi%2C%20Pinolo%21%20Vim%20pelo%20site%20e%20quero%20reservar%20o%20brunch.%20Como%20funciona%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></section>
+<section class="dk"><div class="w"><p class="frase" data-palavras>Mesa posta, taça cheia e tempo para conversar. Em Gramado, a pausa também faz parte do passeio.</p></div></section>
+<section class="vd"><div class="w"><div class="eyebrow">Quando ir</div><h2>Um lugar para cada hora do dia</h2>
+<div class="oc"><div data-entra="sobe"><h3>Café da manhã</h3><p>Itens variados para começar o dia antes de sair pelos passeios. A casa abre às 8h.</p></div>
+<div data-entra="sobe"><h3>Brunch em dupla</h3><p>Sanduíche, bruschetta e café na mesma mesa, sem pressa, com quem você gosta.</p></div>
+<div data-entra="sobe"><h3>Pausa da tarde</h3><p>Um cappuccino e uma fatia de bolo antes de continuar pela avenida. Aberto até as 19h.</p></div></div></div></section>
+<section class="w"><div class="eyebrow">A casa</div><h2>Madeira, luz quente e mesa na calçada</h2>
+<div class="casa"><div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão com teto de madeira e luminárias" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/entrada.jpg" alt="Entrada da cafeteria com árvore de Natal" loading="lazy"></div></div></div>
+<p style="margin-top:26px;max-width:36em">Fica na Av. Borges de Medeiros, 2001, no Centro de Gramado. Quem foi conta do ambiente aconchegante e do atendimento educado.</p></section>
+<section class="w" style="padding-top:0"><div class="eyebrow">Galeria</div><h2>Mais do Pinolo</h2>
+<div class="gal"><img class="l" src="img/fachada.jpg" alt="Fachada do Pinolo Caffè" loading="lazy"><img src="img/mesa-bolo.jpg" alt="Bolo de chocolate e cappuccino na mesa" loading="lazy"><img src="img/teto.jpg" alt="Teto de madeira com luminárias" loading="lazy"><img src="img/bruschetta-perto.jpg" alt="Bruschetta de perto" loading="lazy"><img src="img/sanduiche.jpg" alt="Sanduíche com café" loading="lazy"><img class="l" src="img/mesa.jpg" alt="Mesa na calçada ao fim da tarde" loading="lazy"></div></section>
+<section class="dk"><div class="w"><div class="eyebrow">Quem foi</div><h2>Quem deu 5 estrelas</h2><div class="depg"><figure data-entra="sobe"><blockquote>“As opções de salgado, as tortas, os cafés, tudo é incrivelmente delicioso. Eu recomendo demais. Ambiente agradável. Ótima localização.”</blockquote><figcaption>Bruna M. <span>· no Google, 5 estrelas</span></figcaption></figure><figure data-entra="sobe"><blockquote>“Minha experiência foi maravilhosa, ambiente aconchegante, excelente atendimento, itens do café da manhã variados, excelente qualidade e SABOROSOS!”</blockquote><figcaption>Simone A. <span>· no Google, 5 estrelas</span></figcaption></figure><figure data-entra="sobe"><blockquote>“O melhor café de Gramado, sabores e apresentação perfeitas local aconchegante e muito bonito”</blockquote><figcaption>Vanusa S. <span>· no Google, 5 estrelas</span></figcaption></figure><figure data-entra="sobe"><blockquote>“Excelente ambiente. Quieto, atendentes educados e ótima qualidade nos produtos. Preços excelentes.”</blockquote><figcaption>Sérgio D. <span>· no Google, 5 estrelas</span></figcaption></figure></div></div></section>
+<section class="w"><div class="eyebrow">Monte o pedido</div><h2>Diga o que vai hoje</h2>
+<form data-pedido="5554981267132" data-oi="Oi, Pinolo! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e como retirar?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="bruschetta">Bruschetta</label><label><input type="checkbox" value="bolo de chocolate">Bolo de chocolate</label><label><input type="checkbox" value="cappuccino">Cappuccino</label><label><input type="checkbox" value="sanduíche">Sanduíche</label><label><input type="checkbox" value="café">Café</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Pinolo! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5554981267132" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="w" style="padding-top:0"><div class="eyebrow">Dúvidas</div><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha os itens no formulário acima e toque em enviar. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa pelo WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Todos os dias, das 8h às 19h.</p></details>
+<details><summary>Onde fica?</summary><p>Av. Borges de Medeiros, 2001, Centro, Gramado, RS.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details></section>
+<section class="dk"><div class="w"><div class="eyebrow">Horário e endereço</div><h2>Venha tomar um café</h2><div class="hor"><ul>
+<li><span>Segunda a domingo</span><b>8h às 19h</b></li></ul><div><p>Av. Borges de Medeiros, 2001<br>Centro, Gramado, RS, 95670-000</p><p style="margin:12px 0 22px">WhatsApp (54) 98126-7132</p><a data-btn class="bt o" href="https://wa.me/5554981267132?text=Oi%2C%20Pinolo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></div></section>
+<footer>Pinolo Caffè · Gramado, RS</footer>
+<div class="fx" id="fx"><a data-btn class="bt" href="https://wa.me/5554981267132?text=Oi%2C%20Pinolo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('v',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
